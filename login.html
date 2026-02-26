@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Recetas One Piece</title>
+    <link rel="stylesheet" href="david_judez_recepta.css">
+    <link rel="shortcut icon" href="images/logo.png" type="image/x-icon">
+</head>
+
+<body>
+
+    <header class="header-principal">
+        <img src="images/logo.png" alt="Logo One Piece" class="logo-header">
+        <hgroup>
+            <h1>Acceso a Usuarios</h1>
+            <p>Únete para más recetas!</p>
+        </hgroup>
+    </header>
+
+    <main>
+
+        <!-- Navegación principal: Enlace para volver a la receta -->
+        <nav>
+            <a href="david_judez_recepta.html">← Volver a la receta</a>
+        </nav>
+
+        <section class="contenedor-formularios">
+
+            <!-- Sección Login -->
+            <article class="seccion-formulario seccion-login">
+                <h2>Iniciar Sesión</h2>
+                <!-- Formulario de Login -->
+                <form action="#" class="formulario-auth">
+                    <p class="grupo-formulario">
+                        <label for="login-email">Correo:</label>
+                        <input type="email" id="login-email" name="login-email" placeholder="ejemplo@correo.com"
+                            required>
+                        <small class="pista">Verde si es válido, Rojo si no.</small>
+                    </p>
+
+                    <p class="grupo-formulario">
+                        <label for="login-contrasena">Contraseña:</label>
+                        <input type="password" id="login-contrasena" name="login-contrasena"
+                            placeholder="Mínimo 8 caracteres" required minlength="8">
+                    </p>
+
+                    <button type="submit" class="boton boton-primario">Entrar</button>
+                </form>
+                <p class="texto-cambiar">¿No tienes cuenta? <a href="registro.html"
+                        class="texto-primario">Regístrate</a></p>
+            </article>
+
+        </section>
+
+        <footer>
+            <p>David Judez</p>
+            <small>Derechos reservados</small>
+        </footer>
+
+    </main>
+</body>
+
+</html>

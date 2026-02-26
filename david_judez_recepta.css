@@ -1,0 +1,371 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+/* Importació de tipografia */
+
+body {
+    background: linear-gradient(#E2852E, #ffe196);
+    margin: 0;
+    padding: 0;
+    font-size: 1.2rem;
+    box-sizing: border-box;
+    color: #2C1810;
+    font-family: 'Poppins', sans-serif;
+    margin-left: 1%;
+    min-height: 100vh;
+    background-attachment: fixed;
+}
+
+/* Estils de la capçalera */
+.header-principal {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 20px;
+    padding-left: 20px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.logo-header {
+    height: 80px;
+    width: 80px;
+    object-fit: contain;
+    margin: 0;
+}
+
+a {
+    text-decoration: none;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    display: inline-block;
+    transform-origin: center;
+    color: white;
+}
+
+
+
+img {
+    /* Centrar imatge (display block per al càlcul automàtic del marge) */
+
+    display: block;
+    margin: auto;
+
+    /* Relatiu al contenidor pare */
+    width: 30%;
+
+    /* Vora i ombra */
+    border: 2px solid #0000;
+    /* Dimensions de l'ombra (x, y, desenfocament) */
+    box-shadow: 0 0 5px black;
+
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+
+}
+
+nav,
+footer,
+details,
+article ol {
+    background-color: #ffef91a4;
+    border: 2px solid #FFEE91;
+    border-radius: 10px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    box-sizing: border-box;
+    /* Restabliment de propietats comunes */
+}
+
+/* Efecte Hover comú */
+a:hover,
+img:hover,
+nav:hover,
+footer:hover,
+details:hover,
+article ol:hover {
+    transform: scale(1.02);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+nav {
+    margin: 0px 0px 2%;
+    padding: 1%;
+    display: flex;
+    justify-content: space-between;
+    width: 97%;
+    border-radius: 15px;
+}
+
+
+
+footer {
+    text-align: center;
+    margin: 30px auto 2%;
+    padding: 20px;
+    width: 96%;
+    border-radius: 15px;
+}
+
+details {
+    width: 15%;
+    padding: 5px;
+}
+
+article ol {
+    padding: 15px 15px 15px 40px;
+    margin: 20px 0;
+    width: 99%;
+}
+
+/* Contenidor de formularis (Flex Layout) */
+.contenedor-formularios {
+    /* Contenidor Flex: Disposició en fila */
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    /* Alineació horitzontal */
+    align-items: flex-start;
+    /* Alineació superior */
+    gap: 40px;
+    /* Espaiat entre elements */
+    padding: 20px 0;
+    flex-wrap: wrap;
+    /* Ajust automàtic (Wrap) */
+    width: 99%;
+    /* Ajustar al pare */
+    margin: auto;
+}
+
+/* Estil de la targeta de secció */
+.seccion-formulario {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    /* Dimensions de l'element */
+}
+
+.seccion-login {
+    max-width: 350px;
+    /* 
+     * flex-grow: 1 -> Si sobra espai, creix a ritme normal.
+     * flex-shrink: 1 -> Si falta espai, s'encongeix a ritme normal.
+     */
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 300px;
+}
+
+.seccion-registro {
+    max-width: 600px;
+    /* 
+     * flex-grow: 2 -> Aquest formulari és més important, així que
+     * creixerà el DOBLE de ràpid que el login quan hi hagi espai lliure.
+     */
+    flex-grow: 2;
+    flex-shrink: 1;
+    flex-basis: 450px;
+}
+
+.seccion-formulario h2 {
+    color: #E2852E;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #ffe196;
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+/* Especificitats dels estils de formulari */
+.formulario-auth {
+    display: flex;
+    flex-direction: column;
+    /* Disposició en columna */
+    gap: 15px;
+}
+
+.grupo-formulario {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Disposició en fila (Nom/Cognoms) */
+.fila-formulario {
+    display: flex;
+    gap: 15px;
+    border: none;
+    padding: 0;
+    margin: 0;
+}
+
+.fila-formulario .grupo-formulario {
+    flex: 1;
+    /* Amplada igual */
+}
+
+.formulario-auth label {
+    margin-bottom: 5px;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+/* Estilos base de los inputs */
+.formulario-auth input,
+.formulario-auth select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+    width: 100%;
+    /* Amplada completa */
+    box-sizing: border-box;
+}
+
+/* Evitar estilar el checkbox por accidente */
+.formulario-auth input[type="checkbox"] {
+    width: auto;
+}
+
+.formulario-auth input:focus,
+.formulario-auth select:focus {
+    border-color: #ffe196;
+    outline: none;
+}
+
+/* Input Inválido (Rojo) */
+.formulario-auth input:invalid:not(:placeholder-shown) {
+    color: #e74c3c;
+    border-color: #e74c3c;
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+}
+
+/* Input Válido (Verde) */
+.formulario-auth input:valid:not(:placeholder-shown) {
+    color: #2ecc71;
+    border-color: #2ecc71;
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+}
+
+.pista {
+    font-size: 0.8rem;
+    color: #666;
+    margin-top: 2px;
+}
+
+/* Llista de verificació (Flexbox) */
+.grupo-preferencias {
+    border: 1px solid #ddd;
+    padding: 15px;
+    border-radius: 4px;
+}
+
+.grupo-preferencias legend {
+    color: #E2852E;
+    padding: 0 5px;
+    font-weight: bold;
+}
+
+.contenedor-checkbox {
+    display: flex;
+    flex-wrap: wrap;
+    /* Embolcar elements */
+    gap: 15px;
+}
+
+.contenedor-checkbox label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+    font-weight: normal;
+}
+
+/* Caselles de verificació legals */
+.verificaciones-legales {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+    border: none;
+    padding: 0;
+}
+
+.item-verificacion {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    font-size: 0.9rem;
+}
+
+.item-verificacion input {
+    margin-top: 3px;
+    /* Alineació fina */
+}
+
+/* Botons (Flexbox) */
+.botones-formulario {
+    display: flex;
+    justify-content: space-between;
+    /* Espai entre botons */
+    margin-top: 20px;
+    gap: 10px;
+}
+
+.boton {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.boton-primario {
+    background-color: #E2852E;
+    color: white;
+    flex: 1;
+    /* Emplenar espai restant */
+}
+
+.boton-primario:hover {
+    background-color: #003d70;
+}
+
+.boton-secundario {
+    background-color: #ccc;
+    color: #333;
+}
+
+.boton-secundario:hover {
+    background-color: #bbb;
+}
+
+.texto-cambiar {
+    margin-top: 15px;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+/* Media Query: Responsivitat del formulari */
+@media (max-width: 768px) {
+    .contenedor-formularios {
+        flex-direction: column;
+        /* Apilar verticalment */
+        align-items: center;
+    }
+
+    .seccion-login,
+    .seccion-registro {
+        max-width: 100%;
+        /* Amplada completa mòbil */
+    }
+}
+
+/* Classes d'utilitat */
+.margen-sup-20 {
+    margin-top: 20px;
+}
+
+.texto-primario {
+    color: #E2852E;
+}

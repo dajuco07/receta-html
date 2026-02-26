@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro - Recetas One Piece</title>
+    <link rel="stylesheet" href="david_judez_recepta.css">
+    <link rel="shortcut icon" href="images/logo.png" type="image/x-icon">
+</head>
+
+<body>
+
+    <header class="header-principal">
+        <img src="images/logo.png" alt="Logo One Piece" class="logo-header">
+        <hgroup>
+            <h1>Crear Cuenta</h1>
+            <p>Únete para más recetas!</p>
+        </hgroup>
+    </header>
+
+    <main>
+
+        <!-- Navegación principal: Enlace para volver a la receta -->
+        <nav>
+            <a href="david_judez_recepta.html">← Volver a la receta</a>
+        </nav>
+
+        <section class="contenedor-formularios">
+
+            <!-- Sección Registro -->
+            <article class="seccion-formulario seccion-registro">
+                <h2>Crear Cuenta</h2>
+                <!-- Formulario de Registro -->
+                <form action="#" class="formulario-auth">
+
+                        <p class="grupo-formulario">
+                            <label for="registro-nombre">Nombre:</label>
+                            <!-- Pattern: Solo letras y espacios. Title explica el formato -->
+                            <input type="text" id="registro-nombre" name="registro-nombre" pattern="[A-Za-zÀ-ÿ\s]+"
+                                title="Solo letras y espacios" placeholder="Ej. Luffy" required>
+                        </p>
+                        <p class="grupo-formulario">
+                            <label for="registro-apellidos">Apellidos:</label>
+                            <input type="text" id="registro-apellidos" name="registro-apellidos"
+                                pattern="[A-Za-zÀ-ÿ\s]+" title="Solo letras y espacios" placeholder="Ej. Monkey D."
+                                required>
+                        </p>
+
+                    <p class="grupo-formulario">
+                        <label for="registro-edad">Edad:</label>
+                        <input type="number" id="registro-edad" name="registro-edad" placeholder="Ej. 19" required>
+                    </p>
+
+                    <p class="grupo-formulario">
+                        <label for="registro-email">Email:</label>
+                        <input type="email" id="registro-email" name="registro-email" placeholder="ejemplo@correo.com"
+                            required>
+                    </p>
+
+                    <p class="grupo-formulario">
+                        <label for="registro-pass">Contraseña:</label>
+                        <input type="password" id="registro-pass" name="registro-pass" pattern=".{8,}"
+                            title="Mínimo 8 caracteres" placeholder="Mínimo 8 caracteres" required>
+                    </p>
+
+                    <p class="grupo-formulario">
+                        <label for="registro-genero">Género:</label>
+                        <select id="registro-genero" name="registro-genero" required>
+                            <option value="" disabled selected>-- Selecciona --</option>
+                            <option value="hombre">Hombre</option>
+                            <option value="mujer">Mujer</option>
+                            <option value="no-binario">No binario</option>
+                        </select>
+                    </p>
+
+                    <fieldset class="grupo-preferencias">
+                        <legend>Preferencias:</legend>
+                        <div class="contenedor-checkbox">
+                            <label><input type="checkbox" name="registro-recetas" value="veganas"> Vegano</label>
+                            <label><input type="checkbox" name="registro-recetas" value="guisos"> Guisos</label>
+                            <label><input type="checkbox" name="registro-recetas" value="pescado"> Pescado</label>
+                            <label><input type="checkbox" name="registro-recetas" value="carnes"> Carnes</label>
+                            <label><input type="checkbox" name="registro-recetas" value="postres"> Postres</label>
+                        </div>
+                    </fieldset>
+
+                    <fieldset class="verificaciones-legales">
+                        <p class="item-verificacion">
+                            <input type="checkbox" id="check-privacidad" required>
+                            <label for="check-privacidad">Acepto la <a href="privacitat.html"
+                                    class="texto-primario">privacidad</a></label>
+                        </p>
+                        <p class="item-verificacion">
+                            <input type="checkbox" id="check-terminos" required>
+                            <label for="check-terminos">Acepto los <a href="termes.html"
+                                    class="texto-primario">términos</a></label>
+                        </p>
+                        <p class="item-verificacion">
+                            <input type="checkbox" id="check-noticias">
+                            <label for="check-noticias">Recibir noticias</label>
+                        </p>
+                    </fieldset>
+
+                    <div class="botones-formulario">
+                        <button type="reset" class="boton boton-secundario">Borrar</button>
+                        <button type="submit" class="boton boton-primario">Registrarme</button>
+                    </div>
+
+                </form>
+                <p class="texto-cambiar">¿Ya tienes cuenta? <a href="login.html" class="texto-primario">Inicia
+                        Sesión</a></p>
+            </article>
+
+        </section>
+
+        <footer>
+            <p>David Judez</p>
+            <small>Derechos reservados</small>
+        </footer>
+
+    </main>
+</body>
+
+</html>
